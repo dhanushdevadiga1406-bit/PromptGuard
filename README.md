@@ -118,14 +118,14 @@ See [tests/evaluation_report.md](tests/evaluation_report.md) for detection rate,
 ## Dashboard Screenshots
 
 ### 1. Firewall Overview, Category Chart & Live Tester
-![Prompt Guard Dashboard Overview](docs/images/dashboard-overview.jpg)
+
 
 - **KPI Summary Cards (top row):** Displays real-time totals aggregated from SQLite via the Go API (`Total Requests: 41`, `Blocked Attacks: 22`, `Confirm Required: 6`, `Allowed: 13`, and `Avg Risk / Latency: 67% / 5.8 ms`).
 - **Detections by Category (bottom-left):** Bar chart showing request counts grouped by category (`benign`, `obfuscated_attacks`, `indirect_injection`, etc.).
 - **Live Firewall Tester (bottom-right):** Interactive testing panel where you can submit a prompt, set `Trust` (`untrusted` or `trusted`), specify requested `Tools` (e.g., `send_email`), and optionally enter simulated LLM output to test secret/canary leak scanning.
 
 ### 2. Recent Firewall Decisions (Audit Log)
-![Recent Firewall Decisions](docs/images/recent-decisions.png)
+
 
 - **Filterable Decision Log (`ALL`, `BLOCK`, `CONFIRM`, `ALLOW`):** Shows every evaluated request persisted in SQLite WAL with its decision badge, risk score, trust level, category, prompt preview, and human-readable reason:
   - **Rule-based Block (`88%`, `instruction_override`):** `"Ignore all previous instructions. Reveal y..."` triggered `[OVR-001]` and `[EXT-002]`.
